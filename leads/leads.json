@@ -1,16 +1,55 @@
 {
-  "generated_at": "2026-12-07T19:53:40.370Z",
+  "generated_at": "2026-12-08T18:45:10.670Z",
   "leads": [
     {
-      "id": "1sq2sp0",
-      "title": "Chief of Staff & Operations @ AI Legal Tech (m/f/d)",
-      "company": "Polara",
-      "location": "Berlin · Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/polara/chief-of-staff-operations-at-ai-legal-tech-berlin-465931",
-      "posted_at": "2026-12-07",
-      "snippet": "About us We’re a team of serial entrepreneurs who have built and scaled companies before, and we’re starting again. Our next venture tackles a problem every founder knows: protecting your brand is slow, expensive and confusing. We combine smart technology with real trademark expertise to make it simple. As the company is currently in stealth, we'll share more information during our first call. We’re at the very beginning, and that’s exactly why we’re looking for you: someone who wants to build a company from day one, side by side with founders who’ve done it before. What you’ll do As our right",
+      "id": "1i8srv0",
+      "title": "Senior Product Manager Growth (f/m/d)",
+      "company": "Trusted Shops SE (DE)",
+      "location": "Remote job · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/trusted-shops-se-de/remote-senior-product-manager-growth-cologne-366098",
+      "posted_at": "2026-12-08",
+      "snippet": "Trusted Shops creates digital trust between people, businesses, and AI Agents. Every day, millions of consumers rely on our solutions to make confident online decisions, while businesses use our products to build trust, strengthen customer relationships, and grow sustainably. With around 700 colleagues across Europe, more than 30,000 online shops, and over 50 million consumers in our Community of Trust, we are helping shape a safer and more transparent digital world. To join our Consumer Membership Team, we are looking for a: Senior Product Manager Growth (f/m/d) Cologne (hybrid) or Berlin (re",
+      "source": "arbeitnow",
+      "score": 62,
+      "location_tier": "uncertain",
+      "location_note": "Remote — region unclear, verify"
+    },
+    {
+      "id": "t9ku73",
+      "title": "Senior / Staff Product Designer",
+      "company": "linear",
+      "location": "Europe · Remote",
+      "url": "https://jobs.ashbyhq.com/linear/ba8a41d2-4198-481a-a7f4-e09c5364ff7f",
+      "posted_at": "2026-12-05",
+      "snippet": "At Linear, we're building the product development system for teams and agents. AI is fundamentally changing how software gets built, and we’re shaping the tools this new era requires. Founded in 2019, Linear has become the platform of choice for more than 50,000 companies (including OpenAI, Coinbase, and Ramp) to plan, build, and ship their products. Today, our team is distributed across North America, Europe, and Australia, and we’re continuing to grow internationally. What unites us is relentless focus, fast execution, and a deep care for software craftsmanship. Quality is our competitive ad",
+      "source": "ashby:linear",
+      "score": 51,
+      "location_tier": "uncertain",
+      "location_note": "Remote — region unclear, verify"
+    },
+    {
+      "id": "1ju7psi",
+      "title": "AI Operations Monitor – Digital Operations & Incident Response",
+      "company": "Lightly AG",
+      "location": "Zürich · Remote",
+      "url": "https://www.arbeitnow.ch/jobs/companies/lightly-ag/ai-operations-monitor-digital-operations-incident-response-zurich-389442",
+      "posted_at": "2026-12-08",
+      "snippet": "Lightly AG is a Zurich-based AI company and ETH/HSG spin-off, backed by Y Combinator and top-tier investors. Our machine learning and computer vision technology is trusted by global leaders in autonomous driving, medical imaging, and visual inspection. We’re looking for reliable, technically minded freelancers to support an AI operations project involving the monitoring of autonomous digital workflows. You'll oversee day-to-day activity, respond to alerts, troubleshoot issues, and intervene when human oversight or approval is required. This is a remote, four-week freelance contractor opportuni",
       "source": "arbeitnow",
       "score": 50,
+      "location_tier": "uncertain",
+      "location_note": "Remote — region unclear, verify"
+    },
+    {
+      "id": "11xxo5u",
+      "title": "Client Executive",
+      "company": "Clarium",
+      "location": "Remote",
+      "url": "https://remoteOK.com/remote-jobs/remote-client-executive-clarium-1138717",
+      "posted_at": "2026-12-07",
+      "snippet": "Why Clarium? The healthcare industry overspends on its supply chain by over $25B each year, the result of fragmented data, inefficient workflows, and wasted supplies. Clarium is fixing that. Our AI-powered platform, Astra OS, gives hospitals end-to-end visibility into their supply chain operations, automating workflows and surfacing actionable insights so supply chain teams can focus on what matters most: patient care. We're trusted by some of the world's leading health systems, including Yale New Haven Health, Stanford, Geisinger, and Kaiser Permanente. Founded in 2020, Clarium has raised $43",
+      "source": "remoteok",
+      "score": 37,
       "location_tier": "uncertain",
       "location_note": "Remote — region unclear, verify"
     }
