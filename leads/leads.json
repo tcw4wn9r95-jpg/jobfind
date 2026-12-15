@@ -1,44 +1,57 @@
 {
-  "generated_at": "2026-12-13T21:54:51.182Z",
+  "generated_at": "2026-12-15T02:07:54.106Z",
   "leads": [
     {
-      "id": "1vbj0wm",
-      "title": "(Senior) SAP ABAP Developer/Architect – Product Development (m/w/d)",
-      "company": "Natuvion GmbH",
-      "location": "Remote job · Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-abap-developer-architect-product-development-berlin-202108",
-      "posted_at": "2026-12-13",
-      "snippet": "Als (Senior) SAP ABAP Developer/Architect – Produktentwicklung (m/w/d) gestaltest du die Zukunft unserer Produktfamilie und Transformationsplattform Natuvion DCS (Data Conversion Suite). Dabei arbeitest du an der Schnittstelle zur unserem Transformationsgeschäft als auch unseren Partnern. Deine Aufgaben: Du bist für das Design, die Entwicklung sowie Erweiterung unseres Service – und Toolportfolios verantwortlich Du konzeptionierst, entwickelst und implementierst neue Funktionalitäten unserer Natuvion Data Conversion Suite Dabei setzt du Integrations- und unit tests auf und führst diese durch D",
+      "id": "dv7jvj",
+      "title": "Product Manager - Administration & Governance",
+      "company": "Supabase",
+      "location": "Anywhere",
+      "url": "https://jobicy.com/jobs/168900-product-manager-administration-governance",
+      "posted_at": "2026-12-14",
+      "snippet": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We’re looking for a Product Manager, Administration & Governance to join our Product Team&hellip;",
+      "source": "jobicy",
+      "score": 70,
+      "location_tier": "worldwide",
+      "location_note": "Remote — worldwide"
+    },
+    {
+      "id": "gv2sqp",
+      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-498176",
+      "posted_at": "2026-12-14",
+      "snippet": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d). Projektstandort: Bonn Zeitraum: 8.Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote Arbeit nur im Bundesgebiet möglich Wichtig: Erfüllung der Kriterien zur SÜ2 nach § 9 SÜG Geheim/Sabota",
       "source": "arbeitnow",
-      "score": 46,
+      "score": 61,
       "location_tier": "uncertain",
       "location_note": "Remote — region unclear, verify"
     },
     {
-      "id": "fds813",
-      "title": "Head of Fleet Operations - DACH",
-      "company": "Roadsurfer",
-      "location": "Remote (Germany)",
-      "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/remote-head-of-fleet-operations-dach-147984",
-      "posted_at": "2026-12-12",
-      "snippet": "Why roadsurfer? TEAM SPIRIT & TEAM EVENTS: Look forward to a collegial atmosphere with flat hierarchies, lots of fun and great team spirit, as well as regular team events such as joint sports sessions, pizza & beer evenings, etc. PERSONAL DEVELOPMENT: We support your personal and professional development through an individual Growth Plan and our Inhouse Academy CAMPER BUDGET: You get an annual camper budget to experience the #happyroadsurfing lifestyle for yourself Keep 4,000+ campers on the road As Head of Fleet Operations DACH, you make sure our fleet is ready when our guests are. You lead o",
+      "id": "4p7x91",
+      "title": "Head of Operations (m/w/d)",
+      "company": "Nature Heart NEM GmbH",
+      "location": "Nidderau · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/nature-heart-nem-gmbh/head-of-operations-nidderau-471495",
+      "posted_at": "2026-12-14",
+      "snippet": "Head of Operations (m/w/d) – 100 % Remote Vollzeit · Remote · Operations Gemeinsam für natürliche Gesundheit – von Herz zu Herz Bei Nature Heart glauben wir an die Kraft der Natur und daran, dass Qualität bei Nahrungsergänzung keine Kompromisse zulässt. Nature Heart ist ein dynamisch wachsendes E-Commerce-Unternehmen für hochwertige Nahrungsergänzungsmittel. Dabei verstehen wir uns nicht nur als Marke, sondern als Gesundheitsbewegung, die Menschen in Deutschland, Europa und weltweit für Gesundheit und Gesundheitsvorsorge begeistern möchte. Mit unserem Wachstum entwickeln sich auch die Anforder",
       "source": "arbeitnow",
-      "score": 45,
+      "score": 50,
       "location_tier": "uncertain",
-      "location_note": "Remote — Germany, verify it covers Luxembourg"
+      "location_note": "Remote — region unclear, verify"
     },
     {
-      "id": "1fwm85q",
-      "title": "Head of Technical Fleet Operations - DACH",
-      "company": "Roadsurfer",
-      "location": "Remote (Germany)",
-      "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/remote-head-of-technical-fleet-operations-dach-222631",
-      "posted_at": "2026-12-12",
-      "snippet": "Why roadsurfer? TEAM SPIRIT & TEAM EVENTS: Look forward to a collegial atmosphere with flat hierarchies, lots of fun and great team spirit, as well as regular team events such as joint sports sessions, pizza & beer evenings, etc. PERSONAL DEVELOPMENT: We support your personal and professional development through an individual Growth Plan and our Inhouse Academy CAMPER BUDGET: You get an annual camper budget to experience the #happyroadsurfing lifestyle for yourself We look for a Market Fleet Manager for the region DACH ! As Market Fleet Manager – DACH you are a key member of the DACH Operation",
+      "id": "ftmm09",
+      "title": "Head of GTM Operations & Client Delivery",
+      "company": "Peakora",
+      "location": "Berlin · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/peakora/head-of-gtm-operations-client-delivery-berlin-324084",
+      "posted_at": "2026-12-14",
+      "snippet": "Über Peakora Peakora ist der führende Go-To-Market Design- & Engineering-Partner in der DACH-Region und entwickelt ganzheitliche Marketing- und Vertriebssysteme, die Lead-Generierung, Umsatzwachstum und CRM-Operationen skalierbar machen. Peakora zählt über 200 Kunden, wurde zum ersten Clay-Enterprise-Partner in Europa, und ist durch die vielen Beiträge an renommierten Konferenzen wie ARRtist, Revenue Royal oder Bits und Pretzels als GTM Thought Leader im DACH-Raum bekannt. Deine Rolle Als Head of GTM Operations & Client Delivery verantwortest du alles, was nach der Vertragsunterzeichnung eines",
       "source": "arbeitnow",
       "score": 45,
       "location_tier": "uncertain",
-      "location_note": "Remote — Germany, verify it covers Luxembourg"
+      "location_note": "Remote — region unclear, verify"
     }
   ]
 }
