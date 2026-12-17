@@ -1,57 +1,31 @@
 {
-  "generated_at": "2026-12-16T17:23:28.300Z",
+  "generated_at": "2026-12-17T13:25:07.394Z",
   "leads": [
     {
-      "id": "19dadrt",
-      "title": "Senior Product Manager (m/f/d)",
-      "company": "Alphapet Ventures GmbH",
-      "location": "Munich · Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/senior-product-manager-munich-125051",
-      "posted_at": "2026-12-16",
-      "snippet": "Join our team Freelance contract, project-based, until July 2027 (extension possible), remote in Germany or in Belgium Your job for healthier pet food: give a brand its next chapter. Better products for dogs and cats start with someone who turns good ideas into things on the shelf. As freelance Senior Product Manager for CPro, our Belgian brand, you do exactly that. You take new products to launch and shape how the brand looks, speaks and grows. Your work reaches pet owners through every pack, claim and recipe. Projects are already running, a repositioning is under way, and your experience cou",
+      "id": "jikflk",
+      "title": "Lead Technical Product Manager, Rail Integrations (all genders)",
+      "company": "Distribusion Technologies",
+      "location": "Remote job · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-lead-technical-product-manager-rail-integrations-all-genders-berlin-466274",
+      "posted_at": "2026-12-17",
+      "snippet": "Distribusion is the world’s leading ground transportation marketplace and gives travellers seamless access to ground transportation online, from search to ticket purchase. We have built a cutting-edge B2B technology platform that connects bus, rail, and ferry operators in 70+ countries with the biggest online retailers, including Google Maps and Booking.com . We are shaping the future of travel and building the largest global network of transport providers and retailers. We are one of the fastest-growing startups in travel, backed by leading venture capital investors including TQ Ventures, Lig",
       "source": "arbeitnow",
       "score": 62,
       "location_tier": "uncertain",
       "location_note": "Remote — region unclear, verify"
     },
     {
-      "id": "crx1e8",
-      "title": "Staff Product Manager, Authentication",
-      "company": "gitlab",
-      "location": "Remote · Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-product-manager-authentication-442179",
-      "posted_at": "2026-12-16",
-      "snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, in",
+      "id": "1gbgzqi",
+      "title": "Engineering Manager, Infrastructure & Operations (all genders)",
+      "company": "Distribusion Technologies",
+      "location": "Remote job · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-engineering-manager-infrastructure-operations-all-genders-berlin-445616",
+      "posted_at": "2026-12-17",
+      "snippet": "About us Distribusion is the world’s leading ground transportation marketplace, giving travellers seamless online access to ground transportation, from search to ticket purchase. We have built a cutting-edge B2B technology platform that connects bus, rail and ferry operators in 70+ countries with the biggest online retailers, including Google Maps and Booking.com . We are shaping the future of travel and building the largest global network of transport providers and retailers. We are one of the fastest-growing startups in travel, backed by leading venture capital investors including TQ Venture",
       "source": "arbeitnow",
-      "score": 62,
+      "score": 56,
       "location_tier": "uncertain",
       "location_note": "Remote — region unclear, verify"
-    },
-    {
-      "id": "j2xas4",
-      "title": "Senior Product Engineer",
-      "company": "prolific",
-      "location": "Remote · Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-senior-product-engineer-240577",
-      "posted_at": "2026-12-16",
-      "snippet": "Se nior Product Engineer Engineering Prolific Prolific is not just another player in the AI space – we are the architects of the human data infrastructure that's reshaping the landscape of AI development. In a world where foundational AI technologies are increasingly commoditized, it's the quality and diversity of human-generated data that truly differentiates products and models. The role We’re looking for Senior Product Engineers with a ‘product builder’ mind-set to join our team and take a pivotal role in the development and guidance of our product. As a ‘t-shaped’ engineer, you will bring ",
-      "source": "arbeitnow",
-      "score": 51,
-      "location_tier": "uncertain",
-      "location_note": "Remote — region unclear, verify"
-    },
-    {
-      "id": "qgqpxt",
-      "title": "Product Solutions Consultant - German Speaking",
-      "company": "Docebo",
-      "location": "Remote Germany",
-      "url": "https://www.arbeitnow.com/jobs/companies/docebo/remote-product-solutions-consultant-german-speaking-479362",
-      "posted_at": "2026-12-16",
-      "snippet": "Artificial Intelligence. Actual Impact. At Docebo, we’re using AI to change how people learn at work—and we mean actually change it. We’re an AI-powered learning platform that helps organizations create, deliver, and manage training all in one place. But our real mission goes deeper: we help teams move faster, work smarter, and focus on the work that truly matters. Our platform is built with intelligent, time-saving tools that personalize learning, eliminate busywork, and turn training from a checkbox into a superpower. The result? Better experiences for learners and real results for businesse",
-      "source": "arbeitnow",
-      "score": 45,
-      "location_tier": "uncertain",
-      "location_note": "Remote — Germany, verify it covers Luxembourg"
     }
   ]
 }
