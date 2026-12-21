@@ -1,31 +1,44 @@
 {
-  "generated_at": "2026-12-20T12:35:22.949Z",
+  "generated_at": "2026-12-21T15:44:57.346Z",
   "leads": [
     {
-      "id": "1wdne6c",
-      "title": "Engineering Manager, SSCS: Supply Chain",
-      "company": "gitlab",
-      "location": "Remote · Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-sscs-supply-chain-296672",
+      "id": "1uj1yl",
+      "title": "Senior Product Manager",
+      "company": "Cosuno",
+      "location": "Berlin/Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/cosuno/senior-product-manager-berlin-127444",
       "posted_at": "2026-12-20",
-      "snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, in",
+      "snippet": "Turn new revenue opportunities into products construction companies pay for. Your mission Cosuno is the marketplace where construction companies run their tenders: general contractors invite subcontractors to bid, and subcontractors find and win new projects. More than €100 billion in bid volume has already been tendered on our platform. We see several ways to grow from here, such as new modules for existing customers or customer segments we don't serve yet. As our Senior PM for Growth, you'll own one of these opportunities and you'll help choose the next. Next to that, you'll take care of the",
       "source": "arbeitnow",
-      "score": 67,
+      "score": 57,
       "location_tier": "uncertain",
       "location_note": "Remote — region unclear, verify"
     },
     {
-      "id": "kxjy7f",
-      "title": "Lifecycle Value Manager, Metca",
-      "company": "Everpure",
-      "location": "EMEA",
-      "url": "https://remoteOK.com/remote-jobs/remote-lifecycle-value-manager-metca-everpure-1139254",
-      "posted_at": "2026-12-19",
-      "snippet": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. This type of workâwork that changes the worldâis what the tech industry was founded on. So, if you're ready to seize the endless opportunities and leave your mark, come join us. THE ROLE As one of the first Lifecycle Val",
-      "source": "remoteok",
-      "score": 46,
-      "location_tier": "eu",
-      "location_note": "Remote — EU-wide"
+      "id": "1uj24ua",
+      "title": "Senior Product Builder - Hub",
+      "company": "Camunda",
+      "location": "Remote · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-product-builder-hub-20717",
+      "posted_at": "2026-12-20",
+      "snippet": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control they need to move AI from pilots to production — safely and at scale. Trusted by over 700 organizations worldwide , including 9 of top 10 US banks, Camunda helps enterprises boost operational efficiency, accelerate time-to-value, and deliver better customer experiences. Fully remote and global, we are in the middle of som",
+      "source": "arbeitnow",
+      "score": 51,
+      "location_tier": "uncertain",
+      "location_note": "Remote — region unclear, verify"
+    },
+    {
+      "id": "1ownhej",
+      "title": "Operations Lead (m/w/d), Business Operations & Customer Relations",
+      "company": "ProviPanda GmbH",
+      "location": "Berlin · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/provipanda-gmbh/operations-lead-business-operations-customer-relations-berlin-253703",
+      "posted_at": "2026-12-20",
+      "snippet": "Hamburg (vor Ort) oder remote mit 1× pro Monat Pflichtpräsenz in Hamburg · Vollzeit · unbefristet · 58.000–70.000 €/Jahr Über ProviPanda ProviPanda ist die größte Sales-Job-Plattform im DACH-Raum. Wir sind ein Team aus 17 Leuten und wachsen sehr schnell. Wir haben ein Produkt mit echtem Mehrwert und eine klare Vision. Deine Rolle Du leitest den Bereich Business Operations & Customer Relations und verantwortest ein Team von 5+ Mitarbeitenden. Du bist die Schnittstelle zwischen Sales, Dev, Marketing, Customer Relations und Business Operations. Jede Woche gehst du mit dem Gründer und Geschäftsfüh",
+      "source": "arbeitnow",
+      "score": 45,
+      "location_tier": "uncertain",
+      "location_note": "Remote — region unclear, verify"
     }
   ]
 }
