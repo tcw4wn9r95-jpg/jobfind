@@ -1,57 +1,31 @@
 {
-  "generated_at": "2026-12-28T16:56:17.392Z",
+  "generated_at": "2026-12-29T15:12:09.752Z",
   "leads": [
     {
-      "id": "o80zvn",
-      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice · Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-62562",
-      "posted_at": "2026-12-27",
-      "snippet": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d). Projektstandort: Bonn Zeitraum: 8.Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote Arbeit nur im Bundesgebiet möglich Wichtig: Erfüllung der Kriterien zur SÜ2 nach § 9 SÜG Geheim/Sabota",
+      "id": "s53nh8",
+      "title": "Senior Product Engineer (m/f/x)",
+      "company": "Makersite GmbH",
+      "location": "Remote job · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-76337",
+      "posted_at": "2026-12-29",
+      "snippet": "Senior Product Engineer (m/f/x) Location: EU/UK (Remote) EUR 70,000 – EUR 100,000 Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle intelligence platform, we empower companies to make smarter, more sustainable decisions across their entire supply chain. Our cutting-edge software enables teams to design, prototype, and manufacture with transparency, efficiency, and responsibility—reducing environmental impact while optimizing performance. We're a fast-growing, innovative compa",
       "source": "arbeitnow",
-      "score": 61,
+      "score": 56,
       "location_tier": "uncertain",
       "location_note": "Remote — region unclear, verify"
     },
     {
-      "id": "5s84du",
-      "title": "Global Product Manager - Machine Vision (m/f/d)",
-      "company": "Vision Markets - Your global growth in Machine Vision",
-      "location": "Berlin · Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/vision-markets-your-global-growth-in-machine-vision/global-product-manager-machine-vision-berlin-493764",
-      "posted_at": "2026-12-27",
-      "snippet": "Our client is a leading player in industrial imaging and machine vision, valued by manufacturers worldwide for its precision-engineered cameras and deep application know how. For more than four decades, the company has built a strong presence across Europe, North America, and Asia. Its cameras are embedded in world-class systems for quality inspection, industrial sorting, aerial imaging, and other demanding systems. In line with the growth strategy, we are looking for a Global Product Manager - Machine Vision (m/f/d) You will own a part of a broad portfolio of cameras and imaging components, d",
-      "source": "arbeitnow",
-      "score": 57,
-      "location_tier": "uncertain",
-      "location_note": "Remote — region unclear, verify"
-    },
-    {
-      "id": "1gc6kdj",
-      "title": "Head of Operations / Operative Leitung (m/w/d)",
-      "company": "Impian GmbH",
-      "location": "Berlin · Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/impian-gmbh/head-of-operations-operative-leitung-berlin-328737",
-      "posted_at": "2026-12-28",
-      "snippet": "Über uns Wir bei der Impian GmbH sind ein profitables, vollständig remote arbeitendes Medien- und Verlagsunternehmen im DACH-Raum mit rund 2 Mio. € Jahresumsatz, einem eingespielten Kernteam und einem festen Netzwerk aus Vertriebspartnern und freien Dienstleistern. Unsere Abläufe laufen digital, schlank und mit klarem Fokus auf Automatisierung und KI. Deine Rolle Du übernimmst Schritt für Schritt die operative Führung des Tagesgeschäfts und baust die Position mittelfristig bis zur Prokura aus – direkt an der Seite der Geschäftsführung. Steuerung und Weiterentwicklung der internen Abläufe zwisc",
+      "id": "k7cgtt",
+      "title": "Product Engineer",
+      "company": "Reversinglabs",
+      "location": "Germany · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/reversinglabs/remote-product-engineer-germany-275520",
+      "posted_at": "2026-12-29",
+      "snippet": "At ReversingLabs, we provide the world’s largest threat intelligence repository to protect software development and power advanced security solutions, keeping leading cybersecurity organizations and Fortune 500 enterprises informed and ahead of threats. Only ReversingLabs delivers the software package analysis speed and depth needed to protect against software supply chain risk. Our vision: arm every company with end-to-end insights so development releases securely, IT purchases safely, and the SOC can detect, isolate, and respond. Your future role as a Senior Software Engineer is extremely im",
       "source": "arbeitnow",
       "score": 50,
       "location_tier": "uncertain",
-      "location_note": "Remote — region unclear, verify"
-    },
-    {
-      "id": "gcvhd9",
-      "title": "Senior PreSales and Solution Consultant - Polizei / Bundeswehr",
-      "company": "celonis",
-      "location": "Remote · Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-presales-and-solution-consultant-polizei-bundeswehr-1307",
-      "posted_at": "2026-12-27",
-      "snippet": "Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity and sustainability by giving A",
-      "source": "arbeitnow",
-      "score": 37,
-      "location_tier": "uncertain",
-      "location_note": "Remote — region unclear, verify"
+      "location_note": "Remote — Germany, verify it covers Luxembourg"
     }
   ]
 }
