@@ -1,31 +1,18 @@
 {
-  "generated_at": "2026-12-29T15:12:09.752Z",
+  "generated_at": "2026-12-30T14:30:47.667Z",
   "leads": [
     {
-      "id": "s53nh8",
-      "title": "Senior Product Engineer (m/f/x)",
-      "company": "Makersite GmbH",
-      "location": "Remote job · Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-product-engineer-germany-76337",
+      "id": "1nrxjpw",
+      "title": "Chief Operating Officer (COO)",
+      "company": "Pergolux",
+      "location": "Frankfurt | Global Team",
+      "url": "https://www.arbeitnow.com/jobs/companies/pergolux/chief-operating-officer-coo-berlin-216292",
       "posted_at": "2026-12-29",
-      "snippet": "Senior Product Engineer (m/f/x) Location: EU/UK (Remote) EUR 70,000 – EUR 100,000 Who You’ll Work For : At Makersite, we're pioneering the future of sustainable product development and digital collaboration. As a leading platform for product lifecycle intelligence platform, we empower companies to make smarter, more sustainable decisions across their entire supply chain. Our cutting-edge software enables teams to design, prototype, and manufacture with transparency, efficiency, and responsibility—reducing environmental impact while optimizing performance. We're a fast-growing, innovative compa",
+      "snippet": "Chief Operating Officer (COO) (m/f/d) Company description Quality outdoor living was never meant to be a luxury. That's why we build PERGOLUX. Founded in Bergen, Norway, in 2021, we now sell pergolas, awnings and conservatories directly to customers in 13 markets. We are around 300 people, self-funded. From product development to customer service, we run almost every core process ourselves. Our goal: to become the world's number one outdoor living brand. Role description As COO, you will scale our entire value chain, from factory to customer. You report directly to the CEO and own Procurement ",
       "source": "arbeitnow",
-      "score": 56,
-      "location_tier": "uncertain",
-      "location_note": "Remote — region unclear, verify"
-    },
-    {
-      "id": "k7cgtt",
-      "title": "Product Engineer",
-      "company": "Reversinglabs",
-      "location": "Germany · Remote",
-      "url": "https://www.arbeitnow.com/jobs/companies/reversinglabs/remote-product-engineer-germany-275520",
-      "posted_at": "2026-12-29",
-      "snippet": "At ReversingLabs, we provide the world’s largest threat intelligence repository to protect software development and power advanced security solutions, keeping leading cybersecurity organizations and Fortune 500 enterprises informed and ahead of threats. Only ReversingLabs delivers the software package analysis speed and depth needed to protect against software supply chain risk. Our vision: arm every company with end-to-end insights so development releases securely, IT purchases safely, and the SOC can detect, isolate, and respond. Your future role as a Senior Software Engineer is extremely im",
-      "source": "arbeitnow",
-      "score": 50,
-      "location_tier": "uncertain",
-      "location_note": "Remote — Germany, verify it covers Luxembourg"
+      "score": 45,
+      "location_tier": "worldwide",
+      "location_note": "Remote — worldwide"
     }
   ]
 }
