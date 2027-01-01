@@ -1,4 +1,44 @@
 {
-  "generated_at": "2026-12-31T14:42:58.163Z",
-  "leads": []
+  "generated_at": "2027-01-01T15:07:36.969Z",
+  "leads": [
+    {
+      "id": "1xwxavb",
+      "title": "Product Manager, Agent Platform",
+      "company": "0G",
+      "location": "Remote · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/0g/remote-product-manager-agent-platform-88618",
+      "posted_at": "2027-01-01",
+      "snippet": "About the Role 0G is building the platform that enables AI agents to complete complex, long-running tasks. We’re looking for a Product Manager to own the 0G Agent Harness, agent memory, tooling, evals and developer APIs . Your focus will be making agents fast, reliable and capable—from accessing tools and retaining useful context to completing tasks with minimal intervention. You’ll work closely with engineering to understand developer needs, define priorities and use evaluation results to guide product decisions. This role suits someone who has built LLM platforms, API products, search and re",
+      "source": "arbeitnow",
+      "score": 62,
+      "location_tier": "uncertain",
+      "location_note": "Remote — region unclear, verify"
+    },
+    {
+      "id": "fizg7w",
+      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice · Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
+      "posted_at": "2027-01-01",
+      "snippet": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d). Projektstandort: Bonn Zeitraum: 8.Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote Arbeit nur im Bundesgebiet möglich Wichtig: Erfüllung der Kriterien zur SÜ2 nach § 9 SÜG Geheim/Sabota",
+      "source": "arbeitnow",
+      "score": 61,
+      "location_tier": "uncertain",
+      "location_note": "Remote — region unclear, verify"
+    },
+    {
+      "id": "kqei4l",
+      "title": "Salesforce Operations Specialist - French Speaking - full remote possible",
+      "company": "Pennylane SAS",
+      "location": "Remote · Remote",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/salesforce-operations-specialist-french-speaking-full-remote-possible-71420",
+      "posted_at": "2026-12-31",
+      "snippet": "Are you looking to have an impact on the daily life of millions of entrepreneurs in France (and tomorrow in Europe)? Are you looking for a work environment that values trust, proactivity, and autonomy? Are our Engineering principles aligned with your vision? Then, Pennylane is the right place for you ! Our vision We aim to become the most beloved financial Operating System of French SMEs and Accounting Firms (and soon, European ones). We help entrepreneurs rid themselves of time-consuming tasks related to accounting and finance while providing them with access to key financial information to a",
+      "source": "arbeitnow",
+      "score": 50,
+      "location_tier": "uncertain",
+      "location_note": "Remote — region unclear, verify"
+    }
+  ]
 }
